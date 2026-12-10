@@ -28,5 +28,5 @@ jobs:
 
       - name: Publier l'image
         run: |
-          docker tag churn ghcr.io/rmoulla/mlw_dec26:latest
-          docker push ghcr.io/rmoulla/mlw_dec26:latest
+          docker tag churn ghcr.io/LucieM13/churn_dec26:latest
+          docker push ghcr.io/LucieM13/churn_dec26:latest
